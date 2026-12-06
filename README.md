@@ -99,4 +99,4 @@
 
 **ZumaClone** is a lightweight J2ME (`MIDP 2.0` / `CLDC 1.1`) recreation of **Zuma Deluxe** available for **Nokia Symbian / Series 40** phones, other Java ME devices, and **Android** via **J2ME Loader**. Features a custom 48×48 pixel-art icon, 3D-shaded balls, an Aztec stone frog shooter with dynamic aim reticle, an in-game **`MENU`** button with full game-state saving/loading, a **Help & Support** screen (`807stro47kasup272portminicraft1@mail.ru`), 7 languages, Dark/Light/System themes, full keypad & touchscreen controls, 4 level tracks, power-up balls, built-in tone-sequence music, and persistent `RecordStore` high scores.
  
-
+Ссылка на Trashbox: https://trashbox.ru/topics/228040/zumaclone 
