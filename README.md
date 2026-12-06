@@ -20,6 +20,7 @@
   * العربية (Арабский)
 * 🌓 **3 темы оформления:** Тёмная, Светлая и Системная (адаптируется под палитру устройства).
 * 💾 **Внутриигровое меню (`MENU`) и сохранения:** кнопка **`MENU`** в правом верхнем углу открывает меню паузы, где можно **сохранить текущую игру** (с последующим продолжением из главного меню), включить/выключить звук или вернуться в меню.
+* 🆘 **Раздел «Помощь и поддержка»:** встроенная справка и контакты технической поддержки прямо в меню настроек.
 * 👆 **Два режима управления:** Сенсорное (для сенсорных Symbian/S40 Touch и Android) и классическое кнопочное (для телефонов с физической клавиатурой).
 * 🗺️ **4 уникальные трассы:** *Спираль*, *Петля храма*, *Цветок* и *Лабиринт* (меняются с каждым уровнем).
 * 💣 **Бонусные шары и комбо:**
@@ -33,6 +34,10 @@
 ---
 
 ## 📜 Хронология версий (Changelog)
+
+### **v1.0.2 — Раздел «Помощь и поддержка»**
+* В меню **Настройки** добавлен пункт **«Помощь и поддержка»** с переводом на все 7 языков.
+* Добавлен информационный экран с краткой справкой по игре и адресом электронной почты службы поддержки (`807stro47kasup272portminicraft1@mail.ru`).
 
 ### **v1.0.1 — Релиз с фирменной иконкой и .JAD**
 * Добавлена встроенная пиксельная иконка приложения (`icon.png` 48×48) в стиле классических игр для Nokia.
@@ -92,5 +97,6 @@
 
 ## English Summary
 
-**ZumaClone** is a lightweight J2ME (`MIDP 2.0` / `CLDC 1.1`) recreation of **Zuma Deluxe** available for **Nokia Symbian / Series 40** phones, other Java ME devices, and **Android** via **J2ME Loader**. Features a custom 48×48 pixel-art icon, 3D-shaded balls, an Aztec stone frog shooter with dynamic aim reticle, an in-game **`MENU`** button with full game-state saving/loading, 7 languages, Dark/Light/System themes, full keypad & touchscreen controls, 4 level tracks, power-up balls, built-in tone-sequence music, and persistent `RecordStore` high scores.
+**ZumaClone** is a lightweight J2ME (`MIDP 2.0` / `CLDC 1.1`) recreation of **Zuma Deluxe** available for **Nokia Symbian / Series 40** phones, other Java ME devices, and **Android** via **J2ME Loader**. Features a custom 48×48 pixel-art icon, 3D-shaded balls, an Aztec stone frog shooter with dynamic aim reticle, an in-game **`MENU`** button with full game-state saving/loading, a **Help & Support** screen (`807stro47kasup272portminicraft1@mail.ru`), 7 languages, Dark/Light/System themes, full keypad & touchscreen controls, 4 level tracks, power-up balls, built-in tone-sequence music, and persistent `RecordStore` high scores.
+ 
 
